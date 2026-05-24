@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh api *)",
+      "Bash(powershell -Command \"[System.Text.Encoding]::UTF8.GetString\\([System.Convert]::FromBase64String\\(\\(Get-Content -\\)\\)\\)\")",
+      "Bash(certutil -decode tmp_main.txt bot_main_decoded.txt)",
+      "Bash(del tmp_main.txt bot_main_decoded.txt)"
+    ]
+  }
+}
